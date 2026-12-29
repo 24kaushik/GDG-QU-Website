@@ -5,7 +5,7 @@ import "./NexoraBadge.css";
 export default function NexoraBadge() {
   const configuredUrl =
     import.meta.env.VITE_NEXORA_URL?.trim() ||
-    "https://nexora-2-k27.vercel.app/";
+    "#";
   let href = "";
 
   try {
