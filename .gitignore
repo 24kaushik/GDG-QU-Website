@@ -71,6 +71,8 @@ web_modules/
 
 # dotenv environment variables file
 .env
+.env.*
+!.env.sample
 .env.test
 .env.production
 
@@ -135,3 +137,9 @@ sketch
 
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#Node,react,vite,typescript
+
+.npm-cache/
+tmp/
+
+.npm-cache/
+tmp/
